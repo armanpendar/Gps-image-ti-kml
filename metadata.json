@@ -1,0 +1,6 @@
+{
+  "name": "Android UTM to KML Map Survey Portal",
+  "description": "An interactive development portal and sandbox for an Android application using Jetpack Compose, ML Kit OCR, UTM coordinate extraction, and WGS84 KML export.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
